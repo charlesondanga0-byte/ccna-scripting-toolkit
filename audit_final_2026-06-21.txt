@@ -1,0 +1,37 @@
+=== AUDIT FINAL — 2026-06-21 16:02 ===
+
+
+=============================================
+ÉQUIPEMENT : R1
+=============================================
+
+INTERFACES :
+  GigabitEthernet0/0        192.168.1.1        up
+  GigabitEthernet0/1        unassigned         down
+
+VLANs ACTIFS :
+  VLAN 1     default
+  VLAN 10    ADMIN
+  VLAN 20    USERS
+
+STATUT : OK
+
+=============================================
+ÉQUIPEMENT : R2
+=============================================
+
+INTERFACES :
+  GigabitEthernet0/0        192.168.1.1        up
+  GigabitEthernet0/1        unassigned         down
+
+VLANs ACTIFS :
+  VLAN 1     default
+  VLAN 10    ADMIN
+  VLAN 20    USERS
+
+STATUT : OK
+
+=============================================
+ÉQUIPEMENT : R3_offline
+=============================================
+STATUT : TIMEOUT — équipement injoignable

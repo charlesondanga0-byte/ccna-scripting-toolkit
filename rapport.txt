@@ -1,0 +1,5 @@
+=== Scan réseau démarré ===
+[OK]  8.8.8.8 est ACCESSIBLE
+[OK]  1.1.1.1 est ACCESSIBLE
+[KO]  192.168.1.1 est INACCESSIBLE
+=== Scan terminé ===

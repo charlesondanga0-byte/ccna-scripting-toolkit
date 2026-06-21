@@ -1,0 +1,3 @@
+8.8.8.8 | ping=OK | SSH=fermé | DNS=ouvert | réseau=non
+1.1.1.1 | ping=OK | SSH=fermé | DNS=ouvert | réseau=non
+192.168.1.1 | ping=KO | SSH=fermé | DNS=fermé | réseau=oui

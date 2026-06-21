@@ -1,0 +1,38 @@
+=== RAPPORT D'AUDIT RÉSEAU — 2026-06-21 15:43 ===
+
+
+========================================
+ÉQUIPEMENT : R1
+========================================
+
+[show version]
+Cisco IOS Version 15.1, Router R1, uptime 1 day
+
+[show ip interface brief]
+Interface              IP-Address      OK? Method Status
+GigabitEthernet0/0     192.168.1.1     YES manual up
+GigabitEthernet0/1     unassigned      YES unset  down
+
+[show vlan brief]
+VLAN Name              Status
+1    default           active
+10   ADMIN             active
+20   USERS             active
+
+========================================
+ÉQUIPEMENT : R2
+========================================
+
+[show version]
+Cisco IOS Version 15.1, Router R1, uptime 1 day
+
+[show ip interface brief]
+Interface              IP-Address      OK? Method Status
+GigabitEthernet0/0     192.168.1.1     YES manual up
+GigabitEthernet0/1     unassigned      YES unset  down
+
+[show vlan brief]
+VLAN Name              Status
+1    default           active
+10   ADMIN             active
+20   USERS             active
